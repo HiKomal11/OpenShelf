@@ -8,6 +8,12 @@ The platform supports text-based and scanned PDF documents, automated OCR proces
 
 ---
 
+> **Built for GrowthX × AWS Off Campus**
+>
+> Off Campus Code: **`8JB7F7`**
+>
+
+
 # Live Application
 
 **Production Application:**
